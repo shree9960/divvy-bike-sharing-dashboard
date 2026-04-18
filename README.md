@@ -31,15 +31,11 @@ This project analyzes bike-sharing data to understand rider behavior, trip trend
 * Top Stations Analysis
 * Interactive Filters
 
-## 📷 Dashboard Preview
-
-(Add your screenshot here)
-
 ## 📁 Files Included
 
 * Power BI file (.pbix)
 * Dashboard screenshot
-* Insights report
+* Data file
 
 ---
 
